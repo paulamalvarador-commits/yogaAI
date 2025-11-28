@@ -1,0 +1,14 @@
+left_elbow_angle
+right_elbow_angle
+left_shoulder_angle
+right_shoulder_angle
+left_knee_angle
+right_knee_angle
+angle_for_ardhaChandrasana1
+angle_for_ardhaChandrasana2
+hand_angle
+left_hip_angle
+right_hip_angle
+neck_angle_uk
+left_wrist_angle_bk
+right_wrist_angle_bk
